@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 316｜Tactile Mini Sculpture: keeps the photo and condenses its subject into one small handmade-looking 3D symbol — simplified sculptural geometry with rounded volumes, soft, gently exaggerated, not quite symmetrical proportions, and only one to three key identifying features. Matte tactile materials such as paper fibre, felt, soft clay, woven textile or wood, with tiny edge errors and handmade marks, not realistic CG or plastic toys. A controlled palette of two to five colours such as cream, warm orange, rust red, denim blue and sage green; the piece stands alone in clean whitespace with no extra elements, plus a very short title or collection number in a small modern type. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-316 or asks for a felt, clay or tactile 3D icon, handcrafted collectible symbol from a photo.",
-  "short_description": "触觉小雕：把照片主体收成毛毡、软陶或木纸般手作质感的一枚小型收藏雕塑符号",
+  "short_description": "毛毡小立体·极简符号化·旅行冰箱贴：把照片主体收成毛毡、软陶或木纸般手作质感的一枚小型收藏雕塑符号",
   "zh-CN": {
-    "name": "触觉小雕",
+    "name": "毛毡小立体·极简符号化·旅行冰箱贴",
+    "old_name": "触觉小雕",
+    "open": "一枚毛茸茸的立体小摆件，独自摆在素纸正中。花田、雪山和夜市，全捏成了掌心大的毛毡块。",
+    "points": [
+      {
+        "title": "一池凉水揉成厚毡垫",
+        "text": "蓝色泳池那张全是冰凉流动的水，成品压成圆角厚蓝毡，带波纹和三条深蓝泳道线。原本兜不住的凉水换上绒面，显得暖和实在、像能攥在掌心，靠这三条线也不会认成普通蓝垫子。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "人挤人变成包场逛小摊",
+        "text": "傍晚夜市那张原本挤满路人，成品只留一座白尖顶毛毡小摊，挂六颗暖灯、摆黄红两瓶酱料。原图满是人挨人的局促劲，换成一个亮灯小摊，倒像整晚的夜宵摊只为你一个人开张。",
+        "sample": "sample-03.png"
+      }
+    ],
+    "trick": "诀窍是「形要简，面要糙」。外形狠做减法，把场景削成两三个圆润块面；表面反过来做足毛糙感，铺满毛毡绒毛、木纹和手工捏边。块面简单了，这些细碎材质反而看得最清。",
+    "trick_prompt": "将主体提炼为极简圆润的立体几何小物件，只留两三个核心特征，表面用羊毛毡纤维、软陶或木纹等哑光手作肌理，居中摆在素白纸面并大面积留白。",
+    "when": "景色太散、路人太杂的旅行照：大片花海、拥挤夜市、满山红叶，或只有一片水面的泳池。",
     "tagline": "保留原照片，把主体收成一枚像毛毡或软陶手工捏出来的小收藏雕塑。",
     "look": "照片保持原样，设计部分不是平面画，而是一个看上去有体积的小物件：圆润块面、柔和比例、轻微夸张、不完全对称，只保留一到三个最关键的识别特征，比如一种轮廓、一个姿态或一件标志物。表面是哑光的手作材料，纸纤维、毛毡、织物、软陶或木纹，带细小的边缘误差和手工痕迹，不是光滑的 CG 或塑料玩具。颜色两到五种，如奶油白、暖橙、锈红、牛仔蓝、鼠尾草绿。它单独放在干净的空白里，不加别的元素；旁边一行极短的标题或收藏编号。",
     "traits": [
