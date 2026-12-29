@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 316"
   short_description: "毛毡小立体·极简符号化·旅行冰箱贴：把照片主体收成毛毡、软陶或木纸般手作质感的一枚小型收藏雕塑符号"
-  default_prompt: "Use $xxd-panel-316 to turn my photo into Tactile Mini Sculpture artwork."
+  default_prompt: "Use $xxd-panel-316 to turn my photo into Felt Mini artwork."

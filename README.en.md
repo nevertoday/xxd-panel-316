@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 316｜Tactile Mini Sculpture
+# XXD Panel 316｜Felt Mini · Symbolic Simplification · Travel Fridge Magnet
 
 **Keeps your photo and turns the subject into one small collectible sculpture that looks hand-made from felt or soft clay.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+A fuzzy little 3D ornament sits by itself in the middle of plain paper. Flower fields, snowy mountains, and night markets are all moulded into palm-sized blocks of felt.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A pool of cool water, pressed into thick felt"><br><strong>A pool of cool water, pressed into thick felt</strong><br>In the blue swimming pool image, the water is all cool and flowing. The finished piece is a thick blue felt pad with rounded corners, ripples, and three dark blue lane lines. The cool water, impossible to hold in your hands, takes on a fuzzy surface and looks warm and solid, as if you could hold it in your palm; those three lines keep it from being mistaken for an ordinary blue pad.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-03.png" alt="A packed crowd becomes your own night market stall"><br><strong>A packed crowd becomes your own night market stall</strong><br>In the night-market image at dusk, the original photo is packed with passers-by. The finished piece keeps just one little felt stall with a white pointed roof, six warm lights, and two bottles of yellow and red sauce. The original photo feels cramped, with people packed shoulder to shoulder; with a single lit stall, it feels as if the late-night food stall has opened just for you.</td>
+  </tr>
+</table>
+
+**Steal this trick:** The trick is “keep the shape simple, make the surface rough”. Simplify the overall form, reducing the scene to two or three rounded forms. Then do the opposite on the surface: bring out the roughness with felt fibres, wood grain, and hand-shaped edges. Once the forms are simple, those tiny material details become much easier to see.
+
+Copy this line:
+
+> Reduce the subject to a minimalist, rounded 3D geometric object, keeping only two or three key features. Use matte, handcrafted textures such as wool felt fibres, polymer clay, or wood grain on the surface. Place it in the centre of a plain white paper surface with plenty of empty space.
+
+**When to use it:** For travel photos where the scenery feels scattered and there are too many people around: a huge field of flowers, a crowded night market, a mountainside full of red leaves, or just a stretch of pool water.
+
+**Formerly:** Tactile Mini Sculpture<br>**Keywords:** Tactile sculpture · Felt and soft clay · Rounded volumes · Collectible badge · Clean whitespace
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 316 prompt.
 
-- **What it looks like:** The photo stays as it is. The design is not a flat drawing but a small object with volume: rounded masses, soft proportions, gentle exaggeration and imperfect symmetry, keeping only one to three key identifying features such as an outline, a pose or a signature object. Its surface is a matte handmade material, such as paper fibre, felt, textile, soft clay or wood, with tiny edge errors and maker's marks, never glossy CG or a plastic toy. Two to five colours are used, such as cream, warm orange, rust red, denim blue and sage green. It stands alone in clean empty space with nothing else added, beside one very short title or collection number.
-- **Keywords:** Tactile sculpture · Felt and soft clay · Rounded volumes · Collectible badge · Clean whitespace
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
